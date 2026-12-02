@@ -1,0 +1,25 @@
+SECOM STATISTICAL ROBUSTNESS AND SENSITIVITY ANALYSIS
+Student: Ogena
+Student ID: TUPM-26-7952
+Random Seed: 267952
+Bootstrap Repetitions: 220
+Selected Features: Feature_036, Feature_303, Feature_305, Feature_549, Feature_570
+
+Mean difference = Fail mean - Pass mean (95% percentile bootstrap CI):
+- Feature_036: available-case -0.0120 [-0.2713, 0.2347] | median-imputed -0.0122 [-0.2714, 0.2342] | rank 4 vs 4
+- Feature_303: available-case 0.0004 [-0.0025, 0.0039] | median-imputed 0.0004 [-0.0025, 0.0039] | rank 2 vs 2
+- Feature_305: available-case 0.0048 [-0.0067, 0.0165] | median-imputed 0.0048 [-0.0067, 0.0165] | rank 1 vs 1
+- Feature_549: available-case 0.0117 [-0.1326, 0.2032] | median-imputed 0.0082 [-0.1087, 0.1726] | rank 3 vs 3
+- Feature_570: available-case -0.1164 [-5.0305, 2.8815] | median-imputed -0.1164 [-5.0305, 2.8815] | rank 5 vs 5
+
+Largest Change in Mean Difference: Feature_549 (0.0035)
+Features with Changed Difference Sign: None
+Features with Changed Ranking: None
+Features where CI-excludes-zero conclusion differs: None
+Reproducibility Verified: True
+
+Interpretation Notes:
+- Median imputation pulls group means toward the overall median, so differences can shrink.
+- A CI that includes zero means the group difference is not clearly separated from sampling noise.
+- Rankings use standardized differences because raw features have different scales.
+- Group differences do not establish the cause of manufacturing failures.
